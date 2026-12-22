@@ -1,9 +1,6 @@
-<div align="center">
-
 <table>
 <tr>
-<td valign="middle" width="55%">
-
+<td valign="middle">
 <pre style="white-space: pre; line-height: 1;">
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@#=oo##o==---ooooo#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -51,58 +48,73 @@ o==ooo-..  .-#@@@@@@@@@@@@@@#o=-.--.... ...-=o##@@@@#o=-...............-=##oo=oo
 .....             ..          . .   .                ......                      .
                                   .....                   ........              ..
 </pre>
-
 </td>
-<td valign="middle" width="45%">
 
-<h2>Afrahim Anjum Labib</h2>
+<td valign="middle">
 
-<p><b>Developer • Student • Creative Thinker</b></p>
+<h2>afrahimanjum21-tech@github</h2>
 
-<p>🇧🇩 Bangladesh</p>
+<pre>
+. Name: .............. Afrahim Anjum Labib
+. Location: .......... Bangladesh
+. OS: ................ Windows
+. Role: .............. AI Enthusiast & Developer
+. Focus: ............. AI + Software Engineering
+. Status: ............ Always Building
 
-<p>
-I love building things, exploring new technologies,
-and turning creative ideas into real projects.
-</p>
+.
 
-<h3>Currently Working On</h3>
+- Tech Stack ─────────────────────────
 
-<p>
-🤖 <b>Eva Lin</b><br>
-Personal AI Voice Assistant
-</p>
+. Languages:
+  Python, JavaScript, HTML, CSS
 
-<p>
-💻 Web Development<br>
-⚙️ Automation & Programming<br>
-🚀 Exploring Artificial Intelligence
-</p>
+. Tools:
+  Git, GitHub, VS Code, OpenCode
 
-<h3>Tech Stack</h3>
+. Interests:
+  Artificial Intelligence
+  AI Voice Agents
+  Desktop Automation
+  Web Development
 
-<p>
-Python • JavaScript<br>
-HTML • CSS<br>
-Git • GitHub • VS Code
-</p>
+.
 
-<h3>Connect With Me</h3>
+- Current Projects ───────────────────
 
-<p>
-<a href="https://github.com/afrahimanjum21-tech">
-GitHub Profile
-</a>
-</p>
+. Eva Lin:
+  Personal AI Voice Assistant
+
+. Uttoron:
+  Coaching Management System
+
+. Experiments:
+  Games, Web Apps & AI Projects
+
+.
+
+- Philosophy ─────────────────────────
+
+. Curiosity > Fear
+. Learning > Knowing
+. Building > Dreaming
+
+.
+
+- Contact ────────────────────────────
+
+. GitHub:
+  github.com/afrahimanjum21-tech
+
+. Website:
+  uttoron-coaching.vercel.app
+
+.
+
+──────────────────────────────────────
+> Turning imagination into reality.
+</pre>
 
 </td>
 </tr>
 </table>
-
----
-
-<h3>⚡ Keep Learning. Keep Building. Keep Creating.</h3>
-
-<i>"The journey starts with creativity."</i>
-
-</div>
